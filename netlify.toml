@@ -1,0 +1,25 @@
+# Netlify Configuration File
+# Learn more at https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  # Build only the frontend React assets for Netlify client distribution.
+  # This avoids compiling the Node.js/Express server.ts un-necessarily during client deployment.
+  command = "npx vite build"
+  publish = "dist"
+
+# Rewrite rule for client-side routing.
+# Redirects all navigation paths to index.html so the React app can handle URL paths.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# OPTIONAL: Native CORS-free API Proxying
+# If you deploy your backend Express server separately (e.g. on Render, Fly.io, Railway, or Cloud Run),
+# you can uncomment this redirect block and replace with your backend API endpoint.
+# Then, all frontend fetch('/api/...') calls will be routed cleanly with no CORS issues.
+#
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://your-custom-backend.onrender.com/api/:splat"
+#   status = 200

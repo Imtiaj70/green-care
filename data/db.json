@@ -1,0 +1,179 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "name": "Admin Director",
+      "email": "admin@greencare.org",
+      "password": "admin",
+      "role": "admin",
+      "phone": "+1 (555) 999-0000"
+    },
+    {
+      "id": "u-patient-jane",
+      "name": "Jane Doe",
+      "email": "patient@greencare.org",
+      "password": "password",
+      "role": "patient",
+      "phone": "+1 (555) 124-5821",
+      "dob": "1992-06-21",
+      "bloodGroup": "O+"
+    },
+    {
+      "id": "u-e9hn302o6",
+      "name": "Imtiaj Uddin",
+      "email": "admin@platform.com",
+      "password": "adminpassword123",
+      "role": "patient",
+      "phone": "",
+      "dob": "",
+      "bloodGroup": "O+"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc-1",
+      "name": "Dr. Evelyn Sinclair",
+      "specialty": "Senior Cardiologist",
+      "departmentId": "cardiology",
+      "email": "evelyn.sinclair@greencare.org",
+      "phone": "+1 (555) 381-9201",
+      "availability": [
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ],
+      "hours": "09:00 AM - 03:00 PM",
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&h=400&q=80",
+      "bio": "With over 14 years of clinical experience, Dr. Sinclair specializes in interventional cardiology, heart failure management, and preventive cardiovascular care.",
+      "rating": 4.9,
+      "status": "active"
+    },
+    {
+      "id": "doc-2",
+      "name": "Dr. Marcus Vance",
+      "specialty": "Pediatric Specialist",
+      "departmentId": "pediatrics",
+      "email": "marcus.vance@greencare.org",
+      "phone": "+1 (555) 720-3391",
+      "availability": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "hours": "10:00 AM - 04:00 PM",
+      "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=400&h=400&q=80",
+      "bio": "Dr. Vance focuses on child wellness, asthma therapies, developmental psychology, and nurturing pediatric vaccination schedules.",
+      "rating": 4.8,
+      "status": "active"
+    },
+    {
+      "id": "doc-3",
+      "name": "Dr. Sarah Jenkins",
+      "specialty": "Orthopedic Surgeon",
+      "departmentId": "orthopedics",
+      "email": "sarah.jenkins@greencare.org",
+      "phone": "+1 (555) 441-2092",
+      "availability": [
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "hours": "08:30 AM - 04:30 PM",
+      "image": "https://images.unsplash.com/photo-1594824813573-246434de83fb?auto=format&fit=crop&w=400&h=400&q=80",
+      "bio": "Specializing in sports arthroscopy, complex fractures, joint replacements, and restorative hand surgeries.",
+      "rating": 4.7,
+      "status": "active"
+    },
+    {
+      "id": "doc-4",
+      "name": "Dr. Alistair Sterling",
+      "specialty": "Consultant Neurologist",
+      "departmentId": "neurology",
+      "email": "alistair.sterling@greencare.org",
+      "phone": "+1 (555) 912-3211",
+      "availability": [
+        "Tuesday",
+        "Wednesday"
+      ],
+      "hours": "01:00 PM - 06:00 PM",
+      "image": "https://images.unsplash.com/photo-1622902047395-309e32678469?auto=format&fit=crop&w=400&h=400&q=80",
+      "bio": "Extensively trained in electroencephalography (EEG) mapping, memory disorders, migraine therapy, and neurodegenerative conditions.",
+      "rating": 4.9,
+      "status": "active"
+    },
+    {
+      "id": "doc-5",
+      "name": "Dr. Clara Thorne",
+      "specialty": "Clinical Dermatologist",
+      "departmentId": "dermatology",
+      "email": "clara.thorne@greencare.org",
+      "phone": "+1 (555) 811-3094",
+      "availability": [
+        "Monday",
+        "Thursday",
+        "Friday"
+      ],
+      "hours": "09:00 AM - 01:00 PM",
+      "image": "https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=400&h=400&q=80",
+      "bio": "Dr. Thorne represents our lead skin-cancer screener, utilizing advanced dermoscopy alongside cosmetic restorative treatments.",
+      "rating": 4.6,
+      "status": "active"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt-1",
+      "patientId": "u-patient-jane",
+      "patientName": "Jane Doe",
+      "patientEmail": "patient@greencare.org",
+      "patientPhone": "+1 (555) 124-5821",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Evelyn Sinclair",
+      "departmentName": "Cardiology",
+      "date": "2026-06-20",
+      "time": "10:30 AM",
+      "reason": "Follow-up cardiovascular check from previous ECG chart.",
+      "status": "approved",
+      "createdAt": "2026-06-17T16:17:19.224Z"
+    },
+    {
+      "id": "apt-2",
+      "patientId": "u-patient-jane",
+      "patientName": "Jane Doe",
+      "patientEmail": "patient@greencare.org",
+      "patientPhone": "+1 (555) 124-5821",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Marcus Vance",
+      "departmentName": "Pediatrics",
+      "date": "2026-06-23",
+      "time": "02:15 PM",
+      "reason": "Routine developmental pediatrics screening and immunization inquiry.",
+      "status": "pending",
+      "createdAt": "2026-06-18T04:17:19.224Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1",
+      "patientId": "u-patient-jane",
+      "reportName": "Complete Lipid Panel",
+      "description": "Standard lipid profiles comprising HDL, LDL, and total triglyceride indexes.",
+      "fileName": "lipid_panel_q2.pdf",
+      "fileSize": "142 KB",
+      "uploadDate": "2026-05-15",
+      "doctorNotes": "Cholesterol parameters are in pristine ranges. Maintain physical routines and balanced dieting."
+    }
+  ],
+  "sessions": {
+    "session-lc7owqg5lbdg2ylmytavo": {
+      "userId": "u-patient-jane",
+      "role": "patient",
+      "expiresAt": 1782404300516
+    },
+    "session-li78dthcfpi318vvc5o6hf": {
+      "userId": "u-e9hn302o6",
+      "role": "patient",
+      "expiresAt": 1782404331708
+    }
+  }
+}

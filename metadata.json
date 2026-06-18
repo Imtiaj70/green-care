@@ -1,0 +1,6 @@
+{
+  "name": "GreenCare Hospital Portal",
+  "description": "Full-stack medical portal featuring real-time appointments booking, department directory, patient portal, and a secure administration panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
